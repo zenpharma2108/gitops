@@ -4,7 +4,7 @@ replicaCount: 1
 fullnameOverride: drug-catalog-service
 image:
   repository: 560723068888.dkr.ecr.ap-southeast-2.amazonaws.com/drug-catalog-service
-  tag: sha-9791f17
+  tag: sha-ad0678b
   pullPolicy: Always
 service:
   type: ClusterIP
