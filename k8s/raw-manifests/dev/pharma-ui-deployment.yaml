@@ -20,7 +20,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: pharma-ui
-          image: 873135413040.dkr.ecr.us-east-1.amazonaws.com/pharma-ui:sha-0d828ec
+          image: 560723068888.dkr.ecr.ap-southeast-2.amazonaws.com/pharma-ui:sha-0d828ec
           securityContext:
             readOnlyRootFilesystem: true
           ports:
